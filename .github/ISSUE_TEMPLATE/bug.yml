@@ -1,0 +1,40 @@
+name: Report a bug
+description: Something in Dial Settings doesn't work as it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Tell me what you saw and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen?
+      description: The steps that lead to the problem, if you know them.
+      placeholder: |
+        1. Open ...
+        2. Click ...
+  - type: dropdown
+    id: platform
+    attributes:
+      label: How did you install Dial Settings?
+      options:
+        - Ubuntu, Debian or Mint (.deb)
+        - Fedora or openSUSE (.rpm)
+        - Arch or CachyOS (.pkg.tar.zst)
+        - AppImage
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: e.g. 1.0.0
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots or a short video help a lot. You can drag them here.
