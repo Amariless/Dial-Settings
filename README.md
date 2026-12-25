@@ -67,7 +67,7 @@ It looks for the settings on your own computer and groups them by what they do. 
 - If your version of KDE keeps a setting in another way, that setting is shown locked, with the reason and a button that opens KDE's own page.
 - It never runs as administrator. Those settings are shown, and changed in KDE.
 
-Its settings were changed and undone one by one on Plasma 6.3 (Debian 13) and 6.8 (Fedora 44 and openSUSE Tumbleweed), in containers. Starting and stopping services and arranging several screens could not be tested that way, so be a little more careful with those.
+Its settings were changed and undone one by one on Plasma 6.3 (Debian 13) and 6.8 (Fedora 44 and openSUSE Tumbleweed), in containers. Services, wallpapers and two virtual screens were tested there too. Real monitors, laptop batteries and suspending the computer were not, so be a little more careful with those.
 
 </details>
 
@@ -115,6 +115,23 @@ Your settings and the history of changes stay on your computer. Once a day the a
 
 Measured on a Ryzen 7 8700F with CachyOS. A slower computer will give higher figures. The window is drawn without the graphics card, so it also opens in virtual machines.
 
+<details>
+<summary><b>What's new in 1.0.1</b></summary>
+<br>
+
+- A change that can't be written to the history goes back instead of staying without a way to undo it.
+- A power failure in the middle of a change no longer hides the older history.
+- A risky change that nobody confirmed is tried again if going back failed, and the time to answer starts after you type your password.
+- Several changes made together ask for confirmation if one of them is risky.
+- The wallpaper of a new Plasma can be undone, and plain colors come back as they were.
+- Dial no longer waits forever for a program that doesn't answer.
+- Values changed by other programs are read again when you come back to the window.
+- With the disk full, no empty copies are left behind.
+- Settings files that are links keep their link, even if the file doesn't exist yet.
+- It tells you when a tool says yes but nothing changes.
+
+</details>
+
 ## Download
 
 It needs **KDE Plasma 6** and a 64-bit PC. On Plasma 5 it opens and explains itself, but changes nothing of KDE.
@@ -125,10 +142,10 @@ Open the [latest release](https://github.com/Amariless/Dial-Settings/releases/la
 
 | Your system | File to download | How to install |
 |:---|:---|:---|
-| **Debian 13, recent Kubuntu, KDE neon** | `dial-settings_1.0.0_amd64.deb` | `sudo apt install ./dial-settings_1.0.0_amd64.deb` |
-| **Fedora** | `dial-settings-1.0.0-1.x86_64.rpm` | `sudo dnf install ./dial-settings-1.0.0-1.x86_64.rpm` |
-| **openSUSE** | `dial-settings-1.0.0-1.x86_64.rpm` | `sudo zypper install --allow-unsigned-rpm ./dial-settings-1.0.0-1.x86_64.rpm` |
-| **Arch, CachyOS, EndeavourOS** | `dial-settings-bin-1.0.0-1-x86_64.pkg.tar.zst` | `sudo pacman -U dial-settings-bin-1.0.0-1-x86_64.pkg.tar.zst` |
+| **Debian 13, recent Kubuntu, KDE neon** | `dial-settings_1.0.1_amd64.deb` | `sudo apt install ./dial-settings_1.0.1_amd64.deb` |
+| **Fedora** | `dial-settings-1.0.1-1.x86_64.rpm` | `sudo dnf install ./dial-settings-1.0.1-1.x86_64.rpm` |
+| **openSUSE** | `dial-settings-1.0.1-1.x86_64.rpm` | `sudo zypper install --allow-unsigned-rpm ./dial-settings-1.0.1-1.x86_64.rpm` |
+| **Arch, CachyOS, EndeavourOS** | `dial-settings-bin-1.0.1-1-x86_64.pkg.tar.zst` | `sudo pacman -U dial-settings-bin-1.0.1-1-x86_64.pkg.tar.zst` |
 | **Any other Linux with KDE** | `Dial-Settings-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. |
 
 </div>
