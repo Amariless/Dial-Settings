@@ -14,6 +14,9 @@
   <img src="https://img.shields.io/badge/platform-KDE_Plasma_6-3d444d" alt="KDE Plasma 6">
 </p>
 
+> [!WARNING]
+> **Dial Settings is experimental.** It isn't ready to fully replace System Settings, the KDE app: some settings are missing, and others can only be changed there. Keep System Settings installed and use Dial next to it.
+
 ## What it is
 
 Dial Settings is another settings window for KDE Plasma 6. It brings together the settings of Plasma, the ones you normally change with commands, and those of projects such as the [Caelestia](https://github.com/caelestia-dots/shell) shell.
@@ -114,6 +117,14 @@ Your settings and the history of changes stay on your computer. Once a day the a
 </div>
 
 Measured on a Ryzen 7 8700F with CachyOS. A slower computer will give higher figures. The window is drawn without the graphics card, so it also opens in virtual machines.
+
+<details>
+<summary><b>What's new in 1.0.3</b></summary>
+<br>
+
+- The corners of the window are round and clean, without black tips.
+
+</details>
 
 <details>
 <summary><b>What's new in 1.0.2</b></summary>
