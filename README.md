@@ -119,7 +119,7 @@ Measured on a Ryzen 7 8700F with CachyOS. A slower computer will give higher fig
 <summary><b>What's new in 1.0.2</b></summary>
 <br>
 
-- Searching and changing pages take less than half the processor time.
+- Searching and changing pages take about half the processor time.
 - Programs that only read a settings file no longer wake Dial up.
 - Caelestia 3.0: the dock's options and the section titles are back, with more than 30 lists of choices that were missing.
 - The program is smaller.
