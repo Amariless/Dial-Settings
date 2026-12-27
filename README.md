@@ -116,6 +116,17 @@ Your settings and the history of changes stay on your computer. Once a day the a
 Measured on a Ryzen 7 8700F with CachyOS. A slower computer will give higher figures. The window is drawn without the graphics card, so it also opens in virtual machines.
 
 <details>
+<summary><b>What's new in 1.0.2</b></summary>
+<br>
+
+- Searching and changing pages take less than half the processor time.
+- Programs that only read a settings file no longer wake Dial up.
+- Caelestia 3.0: the dock's options and the section titles are back, with more than 30 lists of choices that were missing.
+- The program is smaller.
+
+</details>
+
+<details>
 <summary><b>What's new in 1.0.1</b></summary>
 <br>
 
@@ -142,10 +153,10 @@ Open the [latest release](https://github.com/Amariless/Dial-Settings/releases/la
 
 | Your system | File to download | How to install |
 |:---|:---|:---|
-| **Debian 13, recent Kubuntu, KDE neon** | `dial-settings_1.0.1_amd64.deb` | `sudo apt install ./dial-settings_1.0.1_amd64.deb` |
-| **Fedora** | `dial-settings-1.0.1-1.x86_64.rpm` | `sudo dnf install ./dial-settings-1.0.1-1.x86_64.rpm` |
-| **openSUSE** | `dial-settings-1.0.1-1.x86_64.rpm` | `sudo zypper install --allow-unsigned-rpm ./dial-settings-1.0.1-1.x86_64.rpm` |
-| **Arch, CachyOS, EndeavourOS** | `dial-settings-bin-1.0.1-1-x86_64.pkg.tar.zst` | `sudo pacman -U dial-settings-bin-1.0.1-1-x86_64.pkg.tar.zst` |
+| **Debian 13, recent Kubuntu, KDE neon** | `dial-settings_1.0.2_amd64.deb` | `sudo apt install ./dial-settings_1.0.2_amd64.deb` |
+| **Fedora** | `dial-settings-1.0.2-1.x86_64.rpm` | `sudo dnf install ./dial-settings-1.0.2-1.x86_64.rpm` |
+| **openSUSE** | `dial-settings-1.0.2-1.x86_64.rpm` | `sudo zypper install --allow-unsigned-rpm ./dial-settings-1.0.2-1.x86_64.rpm` |
+| **Arch, CachyOS, EndeavourOS** | `dial-settings-bin-1.0.2-1-x86_64.pkg.tar.zst` | `sudo pacman -U dial-settings-bin-1.0.2-1-x86_64.pkg.tar.zst` |
 | **Any other Linux with KDE** | `Dial-Settings-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. |
 
 </div>
