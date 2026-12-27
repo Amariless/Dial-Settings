@@ -153,10 +153,10 @@ Open the [latest release](https://github.com/Amariless/Dial-Settings/releases/la
 
 | Your system | File to download | How to install |
 |:---|:---|:---|
-| **Debian 13, recent Kubuntu, KDE neon** | `dial-settings_1.0.2_amd64.deb` | `sudo apt install ./dial-settings_1.0.2_amd64.deb` |
-| **Fedora** | `dial-settings-1.0.2-1.x86_64.rpm` | `sudo dnf install ./dial-settings-1.0.2-1.x86_64.rpm` |
-| **openSUSE** | `dial-settings-1.0.2-1.x86_64.rpm` | `sudo zypper install --allow-unsigned-rpm ./dial-settings-1.0.2-1.x86_64.rpm` |
-| **Arch, CachyOS, EndeavourOS** | `dial-settings-bin-1.0.2-1-x86_64.pkg.tar.zst` | `sudo pacman -U dial-settings-bin-1.0.2-1-x86_64.pkg.tar.zst` |
+| **Debian 13, recent Kubuntu, KDE neon** | `dial-settings_1.0.3_amd64.deb` | `sudo apt install ./dial-settings_1.0.3_amd64.deb` |
+| **Fedora** | `dial-settings-1.0.3-1.x86_64.rpm` | `sudo dnf install ./dial-settings-1.0.3-1.x86_64.rpm` |
+| **openSUSE** | `dial-settings-1.0.3-1.x86_64.rpm` | `sudo zypper install --allow-unsigned-rpm ./dial-settings-1.0.3-1.x86_64.rpm` |
+| **Arch, CachyOS, EndeavourOS** | `dial-settings-bin-1.0.3-1-x86_64.pkg.tar.zst` | `sudo pacman -U dial-settings-bin-1.0.3-1-x86_64.pkg.tar.zst` |
 | **Any other Linux with KDE** | `Dial-Settings-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. |
 
 </div>
